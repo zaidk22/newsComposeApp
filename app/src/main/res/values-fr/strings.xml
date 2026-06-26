@@ -1,0 +1,49 @@
+<resources>
+    <!-- French translations -->
+    <string name="app_name">Actualités Compose</string>
+    
+    <!-- Navigation -->
+    <string name="home">Accueil</string>
+    <string name="search">Rechercher</string>
+    <string name="favorites">Favoris</string>
+    <string name="profile">Profil</string>
+    
+    <!-- Écran d'accueil -->
+    <string name="top_headlines">Gros titres</string>
+    <string name="refresh">Actualiser</string>
+    <string name="no_articles">Aucun article trouvé</string>
+    
+    <!-- Écran de recherche -->
+    <string name="search_news">Rechercher des actualités</string>
+    <string name="search_articles">Rechercher des articles...</string>
+    <string name="enter_search_query">Entrez une requête de recherche pour trouver des articles</string>
+    <string name="no_results_found">Aucun article trouvé</string>
+    
+    <!-- Écran des favoris -->
+    <string name="saved_articles">Articles enregistrés</string>
+    <string name="no_favorites">Pas encore d\'articles favoris</string>
+    
+    <!-- Écran de profil -->
+    <string name="profile_welcome">Bienvenue dans Actualités App</string>
+    <string name="profile_description">Connectez-vous pour enregistrer vos articles préférés et plus</string>
+    <string name="sign_in_google">🔵 Connectez-vous avec Google</string>
+    <string name="demo_mode">Remarque: Mode de démonstration - utilise l\'authentification fictive</string>
+    <string name="logout">Déconnexion</string>
+    
+    <!-- Détails de l'article -->
+    <string name="article_details">Détails de l\'article</string>
+    <string name="back">Retour</string>
+    <string name="comments">Commentaires</string>
+    <string name="add_comment">Ajouter un commentaire...</string>
+    <string name="listen_while_reading">🎵 Écouter en lisant</string>
+    <string name="play">Lecture</string>
+    <string name="stop">Arrêt</string>
+    <string name="playing">En cours de lecture...</string>
+    <string name="tap_to_play">Appuyez pour écouter la musique de fond</string>
+    
+    <!-- Général -->
+    <string name="unknown_author">Inconnu</string>
+    <string name="error">Erreur</string>
+    <string name="loading">Chargement...</string>
+    <string name="retry">Réessayer</string>
+</resources>
